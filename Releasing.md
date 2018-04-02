@@ -1,5 +1,5 @@
 Create a new release with the following settings:
-* _tag version:_ the next version string, see [semver](http://semver.org), for example `v3.2`
+* _tag version:_ the next version string according the rules of [semantic versioning](http://semver.org), for example `v3.2`
 * _target:_ always the master branch
 * _release title:_ is used on Github in the list of releases. Most important change(s).
 * _description:_ list all changes (not the commits) since the last release
