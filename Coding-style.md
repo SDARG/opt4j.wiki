@@ -21,3 +21,6 @@ Integration tests test a whole combination of classes and their correct interact
 * methods are public if they should be used from another object (API)
 * methods are private if the handle an internal state of the object which must not be corrupted
 * all other methods are protected that the class could be extended
+
+# Javadoc
+Read [How to Write Doc Comments](http://www.oracle.com/technetwork/articles/java/index-137868.html).
